@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-12-16",
-  "updatedAt": "2026-12-16T15:01:09.523Z",
-  "exportedAt": "2026-12-16T15:06:39.020Z",
+  "dataAsOf": "2026-12-23",
+  "updatedAt": "2026-12-23T11:06:35.508Z",
+  "exportedAt": "2026-12-23T11:12:47.119Z",
   "districtCode": "OH-09",
   "data": {
     "DISTRICT": {
@@ -97,7 +97,7 @@
         "sourceType": "statutory",
         "hierarchyLevel": 3,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2026-12-23",
         "confidence": "high"
       },
       "src-lucas-boe": {
@@ -109,7 +109,7 @@
         "sourceType": "official-county",
         "hierarchyLevel": 2,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2026-12-23",
         "confidence": "high",
         "notes": "Lucas County is the most populous county in OH-09, encompassing Toledo and surrounding area."
       },
@@ -170,7 +170,7 @@
         "sourceType": "secondary",
         "hierarchyLevel": 4,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2026-12-23",
         "confidence": "high"
       },
       "src-toledo-blade": {
@@ -1749,17 +1749,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-12-16-oh09-auto",
-      "startedAt": "2026-12-16T15:01:05.245Z",
-      "completedAt": "2026-12-16T15:01:09.523Z",
+      "id": "run-2026-12-23-oh09-auto",
+      "startedAt": "2026-12-23T11:06:30.505Z",
+      "completedAt": "2026-12-23T11:06:35.508Z",
       "triggerType": "scheduled",
-      "sourcesChecked": 26,
+      "sourcesChecked": 27,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-12-16 for OH-09. Sources checked: 26. LLM verifications: 17. 3 lastVerified bumps on unchanged sources."
+      "summary": "Automated refresh completed 2026-12-23 for OH-09. Sources checked: 27. LLM verifications: 18. 3 lastVerified bumps on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-12-23T15:01:09.523Z",
+    "NEXT_REFRESH_AT": "2026-12-30T11:06:35.508Z",
     "WEEKLY_REPORT": {
       "id": "wr-oh09-2026-w24",
       "periodStart": "2026-06-08",
